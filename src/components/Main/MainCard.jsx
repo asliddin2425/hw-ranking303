@@ -1,6 +1,6 @@
 import './MainCard.css'
 import Vector from '../../assets/vector.svg'
-export function MainCard(props) {
+export function MainCard({data}) {
     return (
         <div className="main-card">
             <div className='card-head'>
@@ -18,21 +18,35 @@ export function MainCard(props) {
             </div>
 
             <div className='card-body'>
-                <div className='body-section'>
-                    <p>{props.serialNumber }</p>
-                    <div className='person-name'>
-                        <img src={props.personImg} alt="img" />
-                        <h5>{ props.personName}</h5>
-                        <img src={props.flagIcon} alt="icon" />
-                    </div>
-                    <div className='score'>
-                        <h6>{ props.classicPoints}</h6>
-                        <p>{ props.pointsAdd}</p>
-                    </div>
-                    <h6 className='rapid-body'>{ props.rapidPoints}</h6>
-                    <h6 className='blitz-body'>{ props.blitzPoints}</h6>
-                </div>
+                <MainList data={ data} />
             </div>
         </div>
     )
 }
+
+export function MainList({data}) {
+    console.log(data)
+    return (
+        <>
+        {
+                data.map(item => (
+                <div className='body-section' key={item.id}>
+                    <p className='serial-number'>{item.serialNumber }</p>
+                    <div className='person-name'>
+                        <img src={item.personImg} alt="img" />
+                        <h5>{ item.personName}</h5>
+                        <img src={item.flagIcon} alt="icon" />
+                    </div>
+                    <div className='score'>
+                        <h6>{ item.classicPoints}</h6>
+                        <p>{ item.pointsAdd}</p>
+                    </div>
+                    <h6 className='rapid-body'>{ item.rapidPoints}</h6>
+                    <h6 className='blitz-body'>{ item.blitzPoints}</h6>
+                </div>
+            ))
+        }
+        </>
+
+    )
+ }

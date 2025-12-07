@@ -61,7 +61,6 @@
 .card-body{
     width: 1026px;
     height: 550px;
-    border: 1px solid red;
 }
 .body-section{
     display: flex;
@@ -69,13 +68,14 @@
     align-items: center;
     width: 1026px;
     height: 54px;
-    background-color: black;
+    background-color: #15181A;
+    border: 1px solid #272B30;
 }
 .person-name{
     display: flex;
     justify-content: space-around;
     align-items: center;
-    width: 183px;
+    width: 190px;
     height: 24px;
     font-size: 18px;
     font-family: sans-serif;
@@ -117,6 +117,15 @@
     font-weight: 500;
     color: white;
     margin-left: 129px;
+}
+
+.serial-number{
+    width: 13px;
+    height: 22px;
+    color: white;
+    font-family: sans-serif;
+    font-weight: 500;
+    margin-left: 35px;
 }
 
 
