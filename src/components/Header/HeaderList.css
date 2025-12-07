@@ -1,0 +1,134 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: #111315;
+}
+li{
+    list-style: none;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    width: 1376px;
+    height: 76px;
+    margin-top: 20px;
+    margin-left: 32px;
+    border-radius: 16px;
+    background-color: #1A1D1F;
+}
+.img-select{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 257px;
+    height: 24px;
+    margin-left: 24px;
+}
+.img-select img{
+    width: 104px;
+    height: 44px;
+    margin-top: -10px;
+}
+.img-select select{
+    width: 112px;
+    height: 24px;
+    margin-left: 20px;
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: #FFFFFF;
+    user-select: none;
+    background-color: #1A1D1F;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+#list{
+    display: flex;
+    align-items: center;
+    width: 481px;
+    height: 20px;
+    gap: 40px;
+    margin-left: 166px;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: 500;
+    user-select: none;
+    cursor: pointer;
+
+}
+
+.header-icons{
+    display: flex;
+    justify-content: space-between;
+    width: 293px;
+    height: 40px;
+    gap: 20px;
+    padding: 0px;   
+    margin-left: 80px;
+}
+
+.icons{
+    display: flex;
+    justify-content: space-between;
+    width: 120px;
+    height: 24px;
+    gap: 24px;
+    margin: 8px 0px;
+    cursor: pointer;
+}
+.header-icons button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 132px;
+    height: 40px;
+    border: none;
+    user-select: none;
+    border-radius: 8px;
+    background-color: #1C92E0;
+    color: white;
+    font-size: 16px;
+    font-family: sans-serif;
+    font-weight: 500;
+    &:hover{
+        cursor: pointer;
+        transform: scale(90%);
+    }
+}
+.breadcrumb{
+    display: flex;
+    align-items: center;
+    width: 1374px;
+    height: 44px;
+    margin: 0px 34px;
+}
+#navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 160px;
+    height: 20px;
+    padding: 0px;
+    margin: 12px 30px;
+}
+#navigation p{
+    user-select: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: #6D7274;
+}
+#navigation h6{
+    user-select: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: 500;color: white;
+}
+
